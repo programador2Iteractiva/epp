@@ -1,0 +1,86 @@
+<?php
+declare(strict_types=1);
+
+namespace Admin\Controller\Component;
+
+use Cake\Controller\Component;
+use Cake\Controller\ComponentRegistry;
+
+/**
+ * Admin component
+ */
+class AdminComponent extends Component
+{
+    /**
+     * Default configuration.
+     *
+     * @var array
+     *
+     */
+    protected $_defaultConfig = [];
+
+
+
+    private $token = '70AZ7A383UMG2Z67HC0QZIHF0MJIBT5M';
+    private $version = '1';
+    private $server = 'https://174.142.60.54:2087';
+
+    /*private $username = 'ejemplouser';*/
+    /*private $domain = 'midominio.com.co';
+    private $contactemail = 'micorreo@gmail.com';*/
+
+    public function connect($url)
+    {
+        $curl = curl_init();
+        curl_setopt($curl, CURLOPT_SSL_VERIFYHOST, 0);
+        curl_setopt($curl, CURLOPT_SSL_VERIFYPEER, 0);
+        curl_setopt($curl, CURLOPT_RETURNTRANSFER, 1);
+
+        $header[0] = "Authorization: whm root:" . $this->token . "";
+        curl_setopt($curl, CURLOPT_HTTPHEADER, $header);
+        curl_setopt($curl, CURLOPT_URL, $url);
+        $return = curl_exec($curl);
+
+        $http_status = curl_getinfo($curl, CURLINFO_HTTP_CODE);
+        if ($http_status != 200) {
+            echo "[!] Error: " . $http_status . " returned\n";
+           /*return $this->Flash->alerts(__d('administrator', 'Verifica con el 		Administrador. Ha ocurrido un error.'), [
+                'params' => ['type' => 'danger']
+            ]);*/
+        }
+
+        curl_close($curl);
+        return json_decode($return,true);
+        //return json_encode($return['result']);
+
+    }
+
+    /** REGISTRAR DOMINIO **/
+
+    public function create( $data ) {
+        /*$data['domain'] = $this->getRequest()->getData()['domain'];
+        $data['user_name'] = $this->getRequest()->getData()['user_name'];
+        $data['password'] = $this->getRequest()->getData()['password'];
+        $data['contact_email'] = $this->getRequest()->getData()['contact_email'];*/
+
+
+        $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
+
+
+        $return = $this->connect($url);
+
+        /*if($return["result"] != 1) {
+            return false;
+        }else {
+            return true;
+        }*/
+
+        if ($return['metadata']['result'] != 0) {
+            return true;
+        }else {
+            return false;
+        }
+        //var_dump($return);
+
+    }
+}
