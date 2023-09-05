@@ -64,8 +64,11 @@ class AdminComponent extends Component
         $data['contact_email'] = $this->getRequest()->getData()['contact_email'];*/
 
 
+        var_dump($data);
+
         $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
+        var_dump($url);
 
         $return = $this->connect($url);
 
