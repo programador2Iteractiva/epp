@@ -24,6 +24,12 @@ class AdminComponent extends Component
     private $token = '70AZ7A383UMG2Z67HC0QZIHF0MJIBT5M';
     private $version = '1';
     private $server = 'https://174.142.60.54:2087';
+    // private $user_name = 'prueb1020';
+    // private $domain = 'pruebaPruebaprueba.co';
+    // private $password = '123456789';
+    // private $package = 'H2GB';
+    // private $contact_email = 'programador2@interactiva.net.co';
+
 
     /*private $username = 'ejemplouser';*/
     /*private $domain = 'midominio.com.co';
@@ -63,12 +69,12 @@ class AdminComponent extends Component
         $data['password'] = $this->getRequest()->getData()['password'];
         $data['contact_email'] = $this->getRequest()->getData()['contact_email'];*/
 
-
-        var_dump($data);
-
+        //URL ANTERIOR
         $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
         var_dump($url);
+        //URL PRUEBA
+        // $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$this->user_name."&domain=".$this->domain."&password=".$this->password."&cpmod=paper_lantern&pkgname=".$this->package."&contactemail=".$this->contact_email."";
 
         $return = $this->connect($url);
 
