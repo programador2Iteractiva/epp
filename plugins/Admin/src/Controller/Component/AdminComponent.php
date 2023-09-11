@@ -35,7 +35,7 @@ class AdminComponent extends Component
     /*private $domain = 'midominio.com.co';
     private $contactemail = 'micorreo@gmail.com';*/
 
-    public function connect($url)
+    public function connect($response)
     {
         $curl = curl_init();
         curl_setopt($curl, CURLOPT_SSL_VERIFYHOST, 0);
@@ -44,7 +44,7 @@ class AdminComponent extends Component
 
         $header[0] = "Authorization: whm root:" . $this->token . "";
         curl_setopt($curl, CURLOPT_HTTPHEADER, $header);
-        curl_setopt($curl, CURLOPT_URL, $url);
+        curl_setopt($curl, CURLOPT_URL, $response);
         $return = curl_exec($curl);
 
         $http_status = curl_getinfo($curl, CURLINFO_HTTP_CODE);
@@ -70,13 +70,36 @@ class AdminComponent extends Component
         $data['contact_email'] = $this->getRequest()->getData()['contact_email'];*/
 
         //URL ANTERIOR
-        $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
+        // $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
-        var_dump($url);
+        $url = "".$this->server."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
+
+        $curl = curl_init();
+
+        curl_setopt_array($curl, array(
+        CURLOPT_URL => $url,
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_ENCODING => '',
+        CURLOPT_MAXREDIRS => 10,
+        CURLOPT_TIMEOUT => 0,
+        CURLOPT_FOLLOWLOCATION => true,
+        CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+        CURLOPT_CUSTOMREQUEST => 'GET',
+        CURLOPT_HTTPHEADER => array(
+            'Authorization: whm root:798EEEVU70D2FE79YI9EJMUVWOJBVHGL'
+        ),
+        ));
+
+        $response = curl_exec($curl);
+
+        curl_close($curl);
+        echo $response;
+
+        //var_dump($url);
         //URL PRUEBA
         // $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$this->user_name."&domain=".$this->domain."&password=".$this->password."&cpmod=paper_lantern&pkgname=".$this->package."&contactemail=".$this->contact_email."";
 
-        $return = $this->connect($url);
+        $return = $this->connect($response);
 
         /*if($return["result"] != 1) {
             return false;
