@@ -65,6 +65,7 @@ class AdminComponent extends Component
     /** REGISTRAR DOMINIO **/
 
     public function create( $data ) {
+
         /*$data['domain'] = $this->getRequest()->getData()['domain'];
         $data['user_name'] = $this->getRequest()->getData()['user_name'];
         $data['password'] = $this->getRequest()->getData()['password'];
@@ -74,12 +75,35 @@ class AdminComponent extends Component
         // $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
         // $header[0] = $this->headers . $this->token . "";
-        $url = "".$this->server. $this->headers . $this->token . ""."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=jupiter&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
+        // $url = "".$this->server. $this->headers . $this->token . ""."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=jupiter&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
-
-        var_dump($url);
+        
         //URL PRUEBA
         // $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$this->user_name."&domain=".$this->domain."&password=".$this->password."&cpmod=paper_lantern&pkgname=".$this->package."&contactemail=".$this->contact_email."";
+
+        $user = "root";
+
+        $token = "798EEEVU70D2FE79YI9EJMUVWOJBVHGL";
+
+        $query = "https://174.142.60.54:2087/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
+
+        $curl = curl_init();
+
+        curl_setopt($curl, CURLOPT_SSL_VERIFYHOST,0);
+
+        curl_setopt($curl, CURLOPT_SSL_VERIFYPEER,0);
+
+        curl_setopt($curl, CURLOPT_RETURNTRANSFER,1);
+
+        $header[0] = "Authorization: whm $user:$token";
+
+        curl_setopt($curl,CURLOPT_HTTPHEADER,$header);
+
+        curl_setopt($curl, CURLOPT_URL, $query);
+
+        $url = curl_exec($curl);
+
+        var_dump($url);
 
         $return = $this->connect($url);
 
