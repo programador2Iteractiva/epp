@@ -72,7 +72,7 @@ class AdminComponent extends Component
         //URL ANTERIOR
         // $url = "".$this->server."/cpsess".$this->token."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
-        $url = "".$this->server."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
+        $url = "".$this->server."/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=jupiter&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
         $curl = curl_init();
 
