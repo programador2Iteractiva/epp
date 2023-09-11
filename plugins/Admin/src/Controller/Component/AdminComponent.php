@@ -85,7 +85,7 @@ class AdminComponent extends Component
 
         $token = "798EEEVU70D2FE79YI9EJMUVWOJBVHGL";
 
-        $query = "https://174.142.60.54:2087/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=paper_lantern&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
+        $query = "https://174.142.60.54:2087/json-api/createacct?api.version=".$this->version."&username=".$data['user_name']."&domain=".$data['domain']."&password=".rawurlencode($data['password'])."&cpmod=jupiter&pkgname=". $data['package'] ."&contactemail=".$data['contact_email']."";
 
         $curl = curl_init();
 
