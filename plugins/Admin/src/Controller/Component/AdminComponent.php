@@ -21,7 +21,7 @@ class AdminComponent extends Component
 
 
 
-    private $token = '70AZ7A383UMG2Z67HC0QZIHF0MJIBT5M';
+    private $token = '798EEEVU70D2FE79YI9EJMUVWOJBVHGL';
     private $version = '1';
     private $server = 'https://174.142.60.54:2087';
     // private $user_name = 'prueb1020';
