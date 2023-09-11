@@ -84,27 +84,26 @@ class DomainsController extends AppController
 
         $domain = $this->Domains->newEmptyEntity();
         if ($this->request->is('post')) {
-            $this->Admin->create($this->getRequest()->getData());
-            // if ($this->getRequest()->getData('token') === 'TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu') {
-            //     $availability = $this->Domain->check($this->getRequest()->getData('domain_name'));
-            //     if ( ! $availability['premium'] && $availability['available']) {
+            if ($this->getRequest()->getData('token') === 'TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu') {
+                $availability = $this->Domain->check($this->getRequest()->getData('domain_name'));
+                if ( ! $availability['premium'] && $availability['available']) {
 
-            //         $isMainDomain = $this->getRequest()->getData('main_domain');
-            //         if ($isMainDomain == true) {
-            //             $this->Contact->create($this->getRequest()->getData());
-            //             $this->Domain->create($this->getRequest()->getData());
-            //             $this->Admin->create($this->getRequest()->getData());
-            //         } else {
-            //             $this->Contact->create($this->getRequest()->getData());
-            //             $this->Domain->create($this->getRequest()->getData());
-            //         }
-            //         $response = ['message' => 'Dominio registrado.', 'success' => true];
-            //     } else {
-            //         $response = ['message' => 'El dominio ya está registrado o es inválido.', 'success' => false];
-            //     }
-            // } else {
-            //     $response = ['message' => 'Invalid Token.', 'success' => false];
-            // }
+                    $isMainDomain = $this->getRequest()->getData('main_domain');
+                    if ($isMainDomain == true) {
+                        $this->Contact->create($this->getRequest()->getData());
+                        $this->Domain->create($this->getRequest()->getData());
+                        $this->Admin->create($this->getRequest()->getData());
+                    } else {
+                        $this->Contact->create($this->getRequest()->getData());
+                        $this->Domain->create($this->getRequest()->getData());
+                    }
+                    $response = ['message' => 'Dominio registrado.', 'success' => true];
+                } else {
+                    $response = ['message' => 'El dominio ya está registrado o es inválido.', 'success' => false];
+                }
+            } else {
+                $response = ['message' => 'Invalid Token.', 'success' => false];
+            }
 
             /*            $domain = $this->Domains->patchEntity($domain, $this->getRequest()->getData());*/
             /*if ($this->Domains->save($domain)) {
