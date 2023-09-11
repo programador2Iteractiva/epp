@@ -103,7 +103,7 @@ class AdminComponent extends Component
 
         $url = curl_exec($curl);
 
-        var_dump($url);
+        // var_dump($url);
 
         $return = $this->connect($url);
 
