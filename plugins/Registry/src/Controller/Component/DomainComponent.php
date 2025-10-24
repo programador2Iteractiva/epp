@@ -37,19 +37,15 @@ class DomainComponent extends AppComponent
             $frame = new CheckDomainCommand();
 
             $frame->addDomain($domain);
-            $frame->requestPrice();
-            $frame->requestAvailability();
+            //$frame->requestPrice();
+            //$frame->requestAvailability();
 
-
-//pr($frame);
             $response = $this->eppClient->request($frame)->data()['chkData'];
-//echo $response;
-//pr($response);
 
             return [
-                'name'      => $domain,
+                'name'      => $response['cd']['name']['_'],,
                 'premium'   => $response[0]['cd']['@name']['premium'] === '1',
-                'available' => isset($response[1]['cd']['state']) && $response[1]['cd']['state'] === 'available'
+                'available' => $response['cd']['name']['@avail'] === '1'
             ];
         }
 
@@ -73,25 +69,70 @@ class DomainComponent extends AppComponent
     {    
         try {
     
-            $frame = new CreateDomainCommand();
+            // =================================================================
+            // PASO 1: Crear Dominio (SIN NAMESERVERS)
+            // (Basado en xml_domain_create_no_ns)
+            // =================================================================
+            $frameCreate = new CreateDomainCommand();
     
-            $frame->setDomain($domain['domain_name']);
-            $frame->setPeriod('1y');
-            $frame->addHostObj('ns3.dominioya.com.co');
-            $frame->addHostObj('ns4.dominioya.com.co');
-            $frame->setRegistrant($domain['id']);
-            $frame->setAdminContact($domain['id']);
-            $frame->setTechContact($domain['id']);
-            $frame->setBillingContact($domain['id']);
-            $frame->setAuthInfo();
+            $frameCreate->setDomain($domain['domain_name']);
+            $frameCreate->setPeriod('1y');
+            $frameCreate->setRegistrant($domain['id']); // Asumiendo que $domain['id'] es el Contact ID
+            $frameCreate->setAdminContact($domain['id']);
+            $frameCreate->setTechContact($domain['id']);
+            $frameCreate->setBillingContact($domain['id']);
+            $frameCreate->setAuthInfo(); // La biblioteca genera la contraseña
     
-            $response = $this->eppClient->request($frame);
-            $data = $response;
-    
+            // IMPORTANTE: NO añadir 'addHostObj' aquí
+            
+            $responseCreate = $this->eppClient->request($frameCreate);
+            // (Opcional: verificar si $responseCreate fue exitoso antes de continuar)
+
+
+            // =================================================================
+            // PASO 2: Crear Hosts Subordinados
+            // (Basado en xml_host_create_1 y xml_host_create_2)
+            // (Asumiendo que los datos del host vienen en el array $domain)
+            // =================================================================
+            
+            // Host 1
+            $frameHost1 = new CreateHostCommand();
+            $frameHost1->setHost($domain['host1_name']); // ej: 'ns1.example-fast-123.co'
+            $frameHost1->addIpAddress($domain['host1_ip_a'], 'v4'); // ej: '192.0.2.10'
+            if (!empty($domain['host1_ip_b'])) {
+                $frameHost1->addIpAddress($domain['host1_ip_b'], 'v4');
+            }
+            $this->eppClient->request($frameHost1); // Enviar request
+
+            // Host 2
+            $frameHost2 = new CreateHostCommand();
+            $frameHost2->setHost($domain['host2_name']); // ej: 'ns2.example-fast-123.co'
+            $frameHost2->addIpAddress($domain['host2_ip_a'], 'v4'); // ej: '192.0.2.12'
+            if (!empty($domain['host2_ip_b'])) {
+                $frameHost2->addIpAddress($domain['host2_ip_b'], 'v4');
+            }
+            $this->eppClient->request($frameHost2); // Enviar request
+            
+
+            // =================================================================
+            // PASO 3: Actualizar Dominio (Añadir los Hosts creados)
+            // (Basado en xml_domain_update_add_ns)
+            // =================================================================
+            
+            $frameUpdate = new UpdateDomainCommand();
+            $frameUpdate->setDomain($domain['domain_name']);
+            
+            // Añadir los hosts creados en el paso 2
+            $frameUpdate->addHostObj($domain['host1_name']);
+            $frameUpdate->addHostObj($domain['host2_name']);
+            
+            $responseUpdate = $this->eppClient->request($frameUpdate);
+            
+            // La respuesta final es la del Paso 3
             return [
                 'success' => true,
-                'message' => 'Dominio creado exitosamente.',
-                'data' => $data
+                'message' => 'Dominio creado y actualizado exitosamente.',
+                'data' => $responseUpdate // O $responseCreate, según lo que prefieras devolver
             ];
     
         } catch (\InvalidArgumentException $e) {
