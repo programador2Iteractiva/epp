@@ -69,29 +69,45 @@ class DomainComponent extends AppComponent
                 return json_decode($response->getStringBody(), true);*/
     }
 
-    public function create(array $domain)
-    {
-
+    public function create(array $domain): array
+    {    
         try {
+    
             $frame = new CreateDomainCommand();
-
+    
             $frame->setDomain($domain['domain_name']);
             $frame->setPeriod('1y');
-            $frame->addHostObj('ns1.dominioya.com.co');
-            $frame->addHostObj('ns2.dominioya.com.co');
+            $frame->addHostObj('ns3.dominioya.com.co');
+            $frame->addHostObj('ns4.dominioya.com.co');
             $frame->setRegistrant($domain['id']);
             $frame->setAdminContact($domain['id']);
             $frame->setTechContact($domain['id']);
             $frame->setBillingContact($domain['id']);
             $frame->setAuthInfo();
-
-            $test = $this->eppClient->request($frame);
+    
+            $response = $this->eppClient->request($frame);
+            $data = $response;
+    
+            return [
+                'success' => true,
+                'message' => 'Dominio creado exitosamente.',
+                'data' => $data
+            ];
+    
+        } catch (\InvalidArgumentException $e) {
+            return [
+                'success' => false,
+                'message' => 'Error de validación: ' . $e->getMessage()
+            ];
+    
         } catch (\Exception $e) {
-            return $e->getMessage();
+            return [
+                'success' => false,
+                'message' => 'Excepción: ' . $e->getMessage()
+            ];
         }
-
-        return $test->data();
     }
+    
 
     public function update(array $domain)
     {
@@ -99,10 +115,10 @@ class DomainComponent extends AppComponent
             $frame = new UpdateDomainCommand();
 
             $frame->setDomain($domain[0]);
-            $frame->addHostObj('ns1.dominioya.com.co');
             $frame->addHostObj('ns2.dominioya.com.co');
-            $frame->addHostObj('ns1.interactiva.net.co', true);
+            $frame->addHostObj('ns3.dominioya.com.co');
             $frame->addHostObj('ns2.interactiva.net.co', true);
+            $frame->addHostObj('ns3.interactiva.net.co', true);
 
             $response = $this->eppClient->request($frame);
         } catch (\Exception $e) {
