@@ -1,0 +1,236 @@
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 16:16:22 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradedominio3.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"compr1000","domain":"compradedominio3.co","password":">k^X&%v3C2","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradedominio3.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 16:44:55 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio4.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"59e191f97a1d","domain":"compradominio4.co","password":"Sr_cZ?g7yB","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio4.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias: compradominio4.com.co
+ main: compradominio4.co
+ === NUEVO INTENTO DE REGISTRO: 2025-05-05 16:53:26 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio5.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1nt2kd5","domain":"compradominio5.co","password":"CCTcNur8A3","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio5.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias: compradominio5.com.co
+ main: compradominio5.co
+ === NUEVO INTENTO DE REGISTRO: 2025-05-05 17:03:47 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio6.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"ux93e3m","domain":"compradominio6.co","password":"A@ZD^$4F^M","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio6.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias: compradominio6.com.co
+ main: compradominio6.co
+ === NUEVO INTENTO DE REGISTRO: 2025-05-05 17:10:20 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio7.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1l24mw","domain":"compradominio7.co","password":"3Dfgh}{$hF","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio7.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias: compradominio7.com.co
+ main: compradominio7.co
+ data: Array
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 17:14:21 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio8.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1mohwrp","domain":"compradominio8.co","password":"v,sWUJ$K*3","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio8.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias: compradominio8.com.co
+ main: compradominio8.co
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio8.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1mohwrp","domain":"compradominio8.co","password":"v,sWUJ$K*3","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio8.com.co"}
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 17:21:40 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio9.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uh2zll8","domain":"compradominio9.co","password":"dkkaE,W?[5","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio9.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias: compradominio9.com.co
+ main: compradominio9.co
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio9.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uh2zll8","domain":"compradominio9.co","password":"dkkaE,W?[5","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio9.com.co"}
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 17:31:14 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio10.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u15dhqd1","domain":"compradominio10.co","password":"Ye7?CN@GL_","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio10.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 17:38:04 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"compradominio11.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"ujla9ts","domain":"compradominio11.co","password":"L[KKH=VBxY","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"compradominio11.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias creado y estacionado: compradominio11.com.co
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 17:59:59 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"ggooasdjasjdhs.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1wrqv2v","domain":"ggooasdjasjdhs.co","password":"bmx4MgyKkR","contact_email":"programador2@interactiva.net.co","package":"2GB","main_domain":"1","has_alias":"0"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 19:43:43 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"pruebaproduccion.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1gtk98k","domain":"pruebaproduccion.co","password":"vFu4fjp-yZ","contact_email":"programador2@interactiva.net.co","package":"2GB","main_domain":"1","has_alias":"0"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-05 19:48:41 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"pruebaproduccion1.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1vbpqc9","domain":"pruebaproduccion1.co","password":"<FW2JKHBdq","contact_email":"programador2@interactiva.net.co","package":"5GB","main_domain":"1","has_alias":"1","alias":"pruebaproduccion1.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias creado y estacionado: pruebaproduccion1.com.co
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:18:44 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"ulidshne","domain":"dominiodepruebamw.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":true,"has_alias":false}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:23:41 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"ulidshne","domain":"dominiodepruebamw.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:27:05 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uedfgvdf","domain":"dominiodepruebamw.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:32:00 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw1.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uedfgvdf","domain":"dominiodepruebamw1.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:33:30 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw2.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uutjsure","domain":"dominiodepruebamw2.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:46:19 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw2.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uiurygtd","domain":"dominiodepruebamw2.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Error general: Error al crear dominio principal.
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:47:56 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw3.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uiurygtd","domain":"dominiodepruebamw3.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Error general: Error al crear dominio principal.
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:49:05 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw3.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uiurygtd","domain":"dominiodepruebamw3.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Error general: Error al crear dominio principal.
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:51:51 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw3.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uiurygtd","domain":"dominiodepruebamw3.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:54:04 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw4.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"utrebshe","domain":"dominiodepruebamw4.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 14:57:04 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw4.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"utrebshe","domain":"dominiodepruebamw4.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Respuesta creación dominio: {"success":true,"message":"Dominio creado exitosamente.","data":[]}
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 15:01:55 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw4.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"utrebshe","domain":"dominiodepruebamw4.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"true","has_alias":"false"}
+Contacto creado.
+Respuesta creación dominio: {"success":true,"message":"Dominio creado exitosamente.","data":{}}
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 15:42:08 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw2.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"ufzw81","domain":"dominiodepruebamw2.co","password":"?H}R}tj@?_","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"1","has_alias":"0"}
+Contacto creado.
+Respuesta creación dominio: {"success":true,"message":"Dominio creado exitosamente.","data":{}}
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 15:55:51 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw4.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uc1508j","domain":"dominiodepruebamw4.co","password":"wPRrNFt_pa","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"1","has_alias":"0"}
+Contacto creado.
+Respuesta creación dominio: {"success":true,"message":"Dominio creado exitosamente.","data":{}}
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 15:59:09 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw5.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u83bwr6","domain":"dominiodepruebamw5.co","password":"dmYR&Pajy_","contact_email":"programador2@interactiva.net.co","package":"PROMO5GB","main_domain":"1","has_alias":"1","alias":"dominiodepruebamw5.com.co"}
+Contacto creado.
+Respuesta creación dominio: {"success":true,"message":"Dominio creado exitosamente.","data":{}}
+Dominio principal creado.
+Administración de dominio configurada.
+Respuesta creación alias: {"success":true,"message":"Dominio creado exitosamente.","data":{}}
+Error general: Error al estacionar el alias: dominiodepruebamw5.com.co
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 16:09:21 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw6.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1uwqsds","domain":"dominiodepruebamw6.co","password":"AhL45w_cN6","contact_email":"programador2@interactiva.net.co","package":"PROMO5GB","main_domain":"1","has_alias":"0"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 16:11:19 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw7.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u15m205o","domain":"dominiodepruebamw7.co","password":"E$5vTEraR^","contact_email":"programador2@interactiva.net.co","package":"PROMO5GB","main_domain":"1","has_alias":"1","alias":"dominiodepruebamw7.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 16:17:27 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw8.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1nx9edz","domain":"dominiodepruebamw8.co","password":"UZ9FVHJU.@","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"1","has_alias":"1","alias":"dominiodepruebamw8.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias creado y estacionado: dominiodepruebamw8.com.co
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 16:50:29 ===
+Datos recibidos: {"id":"1000937625","name":"daniel cardenas","address":"cra 68","phone_number":"302305555","email":"programador2@interactiva.net.co","domain_name":"dominiodepruebamw9.com.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"u1h59sgl","domain":"dominiodepruebamw9.com.co","password":"S43xaKY99D","contact_email":"programador2@interactiva.net.co","package":"PROMO5GB","main_domain":"1","has_alias":"1","alias":"dominiodepruebamw9.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias creado y estacionado: dominiodepruebamw9.co
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-05-06 21:49:15 ===
+Datos recibidos: {"id":"1000937625","name":"daniel","address":"Calle Falsa 123","phone_number":"3001234567","email":"programador2@interactiva.net.co","domain_name":"testdominioenmw.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"utrebsh","domain":"testdominioenmw.co","password":"Secreta123!","contact_email":"programador2@interactiva.net.co","package":"PROMO2GB","main_domain":"1","has_alias":"1","alias":"testdominioenmw.com.co"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Alias creado y estacionado: testdominioenmw.com.co
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-06-10 17:06:14 ===
+Datos recibidos: {"id":"74378953","name":"camilo andres medina ","address":"sincelejo","phone_number":"3018987525","email":"dioselunicorefugio2025@gmail.com","domain_name":"dioselunicorefugio.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"ura2s23","domain":"dioselunicorefugio.co","password":"sd-MLrn[Y6","contact_email":"dioselunicorefugio2025@gmail.com","package":"PROMO2GB","main_domain":"1","has_alias":"0"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
+=== NUEVO INTENTO DE REGISTRO: 2025-06-30 01:26:34 ===
+Datos recibidos: {"id":"1047399889","name":"Carlos Alberto  Yepes Payares","address":"Cartagena de Indias, Villas de Aranjuez Mz 4A Lo 24","phone_number":"3044554312","email":"ca.yepes.p@gmail.com","domain_name":"reginacoeli.com.co","token":"TU6NtrWknIrUORLBoL9gfrtxNf1v2ixJ6LeoOhcKD11yxCEkNv1cW2c8spJD9stu","user_name":"uspla44","domain":"reginacoeli.com.co","password":"$PdzBuJ\/TG","contact_email":"ca.yepes.p@gmail.com","package":"PROMO2GB","main_domain":"1","has_alias":"0"}
+Contacto creado.
+Dominio principal creado.
+Administración de dominio configurada.
+Dominio registrado exitosamente.
+
